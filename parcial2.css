@@ -1,0 +1,50 @@
+body{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQiX0afyge6yOq8eY9Ob4Ol0AvloRv_VB05A&s);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHepGZ9wDQCpzcEb7xcV73jXHh-xAwfhelQ&s);
+    background-size: 50%;
+    background-position: left center;
+    background-repeat: no repeat;
+}
+
+.titulo{
+    padding-left: 5%;
+}
+
+.left-title{
+    padding-left: 60px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+li::after{
+     content: "✅";
+    font-size: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+li::before{
+    content: "⭐";
+    font-size: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.a:focus{
+    background-color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+}
+
